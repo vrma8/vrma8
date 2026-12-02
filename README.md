@@ -1,4 +1,4 @@
-<img src="./assets/profile.png" width="100%" alt="Welcome" />
+<img src="./assets/profile1.png" width="100%" alt="Welcome" />
 <br>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=4000&pause=1400&color=E9D5FF&center=true&vCenter=true&width=920&height=54&lines=Hey+%3A%29;Build+secure.+Break+smart.+Learn+constantly.;Always+learning%2C+building%2C+breaking%2C+and+rebuilding+better" />
