@@ -1,3 +1,4 @@
+<div align="center">
 <img src="./assets/profile1.png" width="100%" alt="Welcome" />
 <br>
 <picture>
@@ -32,6 +33,10 @@
 <a href="mailto:24bcs096@nith.ac.in" title="Email"><img src="https://cdn.simpleicons.org/gmail/D14836" height="38" alt="Email" /></a>
 <br><br>
 <h1>💻 Tech Stack</h1>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,ts,js,react,nextjs,nodejs,tailwind,postgres,docker,linux,bash,git,aws&perline=7" alt="Tech Stack" />
+</p>
+</div>
 
 <div align="center">
 <img src="./assets/sweep.svg" width="95%" alt="" />
@@ -59,3 +64,4 @@
         <img alt="3D Contribution City" src="./profile-3d-contrib/profile-night-green.svg" />
     </picture>
 </p>
+</div>
