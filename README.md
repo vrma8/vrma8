@@ -25,8 +25,7 @@
 <div align="center">
 <img src="./assets/sweep.svg" width="95%" alt="" />
 <h2>🌐 Socials</h2>
-<a href="https://discord.gg/NcA3NfsjCD" title="Discord"><img src="https://cdn.simpleicons.org/discord/5865F2" height="38" alt="Discord" /></a>  
-<a href="https://instagram.com/vrma_nyt" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="38" alt="Instagram" /></a>  
+<a href="https://discord.gg/NcA3NfsjCD" title="Discord"><img src="https://cdn.simpleicons.org/discord/5865F2" height="38" alt="Discord" /></a>    
 <a href="https://linkedin.com/in/ravi-k-verma" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" /></a>  
 <a href="https://medium.com/@vrma8" title="Medium"><img src="https://cdn.simpleicons.org/medium/888888" height="38" alt="Medium" /></a>  
 <a href="https://pinterest.com/vrma878" title="Pinterest"><img src="https://cdn.simpleicons.org/pinterest/E60023" height="38" alt="Pinterest" /></a>  
