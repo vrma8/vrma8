@@ -127,4 +127,8 @@
         <img alt="3D Contribution City" src="./profile-3d-contrib/profile-night-green.svg" />
     </picture>
 </p>
+<img src="./assets/horizon.svg" width="100%" alt="" />
+<div align="center">
+<br>
+<img src="./assets/dinosour.svg" width="100%" alt="" />
 </div>
