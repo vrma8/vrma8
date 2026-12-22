@@ -35,7 +35,6 @@
 <h1>💻 Tech Stack</h1>
 <img src="https://cdn.simpleicons.org/c/A8B9CC" height="38" title="C" />&nbsp;
 <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="38" title="C++" />&nbsp;
-<img src="https://cdn.simpleicons.org/dotnet/512BD4" height="38" title="DotNET" />&nbsp;
 <img src="https://cdn.simpleicons.org/python/3776AB" height="38" title="Python" />&nbsp;
 <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="38" title="JavaScript" />&nbsp;
 <img src="https://cdn.simpleicons.org/typescript/3178C6" height="38" title="TypeScript" />&nbsp;
